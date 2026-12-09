@@ -1,20 +1,20 @@
 {
-  "name": "facets_overview",
-  "package": "facets-overview",
-  "version": "1.0.0",
-  "title": "مكتبة facets_overview — مكتبة facets_overview للغة APL للغة APL",
-  "description": "مكتبة facets_overview للغة APL. كلمات عربية للغة APL تلف حزمة facets_overview.",
-  "entry": "facets_overview_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "facets-overview"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "facets_overview"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-facets_overview"
+ "name": "facets_overview",
+ "package": "facets-overview",
+ "version": "1.0.0",
+ "title": "مكتبة facets_overview للغة APL",
+ "description": "مكتبة facets_overview للغة APL. كلمات عربية للغة APL تلف حزمة facets_overview.",
+ "entry": "facets_overview_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "facets-overview"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "facets_overview"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-facets_overview"
 }
