@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة facets_overview للغة APL
 
 مكتبة facets_overview للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `facets_overview`.
